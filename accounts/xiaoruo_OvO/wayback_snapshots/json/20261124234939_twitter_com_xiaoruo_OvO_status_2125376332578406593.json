@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2125376332578406593",
+    "created_at": "2026-11-24T23:49:39.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T00:49:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125376332578406593"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1781745564738281472",
+          "start": 3,
+          "username": "Stolly21_TG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125376332578406593",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 50
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125267721529213327",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Stolly21_TG: 转关赞评 提问：大家喜欢什么物质？！\n一等：2t黄油面包＋1t星陨＋1t海螺（价值700cny）\n二等：120mg1161＋3盒0.3g加巴\n三等：1盒橙普＋1盒0.3g加巴\n邮费自理 5天后开\n会认真看此贴回复！给兜麦@phuongnhung…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 632,
+        "media_key": "3_2125267713530675208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX53ua2aQAgYwsy.jpg",
+        "width": 632
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2125376332578406593",
+        "created_at": "2026-11-24T23:49:39.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T00:49:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125376332578406593"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1781745564738281472",
+              "start": 3,
+              "username": "Stolly21_TG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125376332578406593",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 50
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125267721529213327",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Stolly21_TG: 转关赞评 提问：大家喜欢什么物质？！\n一等：2t黄油面包＋1t星陨＋1t海螺（价值700cny）\n二等：120mg1161＋3盒0.3g加巴\n三等：1盒橙普＋1盒0.3g加巴\n邮费自理 5天后开\n会认真看此贴回复！给兜麦@phuongnhung…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125267713530675208"
+          ]
+        },
+        "author_id": "1781745564738281472",
+        "conversation_id": "2125267721529213327",
+        "created_at": "2026-11-24T16:38:05.000Z",
+        "display_text_range": [
+          0,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:38:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125267721529213327"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 126,
+              "id": "1630829799441833987",
+              "start": 110,
+              "username": "phuongnhung3011"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0mZxJMQfoC",
+              "end": 183,
+              "expanded_url": "https://x.com/Stolly21_TG/status/2125267721529213327/photo/1",
+              "media_key": "3_2125267713530675208",
+              "start": 160,
+              "url": "https://t.co/0mZxJMQfoC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125267721529213327",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125267713530675208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1181,
+          "like_count": 66,
+          "quote_count": 2,
+          "reply_count": 58,
+          "retweet_count": 50
+        },
+        "reply_settings": "everyone",
+        "text": "转关赞评 提问：大家喜欢什么物质？！\n一等：2t黄油面包＋1t星陨＋1t海螺（价值700cny）\n二等：120mg1161＋3盒0.3g加巴\n三等：1盒橙普＋1盒0.3g加巴\n邮费自理 5天后开\n会认真看此贴回复！给兜麦@phuongnhung3011一些制作灵感吧~（兜麦绝赞rc在枢纽主页链接( *ˊᵕˋ)✩︎‧₊ https://t.co/0mZxJMQfoC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125376332578406593",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3225,
+          "following_count": 97,
+          "like_count": 4397,
+          "listed_count": 4,
+          "media_count": 224,
+          "tweet_count": 3160
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-20T18:03:50.000Z",
+        "description": "防炸：@shuniutoky\n学习药理的oder、ed蛆、162cm35kg、鼻吸130mgDPT存活、休学无所事事、尼古丁依赖持续、外出无能家里蹲。（互fo欢迎~查成分回fo回私信这些！有时候没及时回是上限了。。等等我´꒳` ）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 3,
+                "username": "shuniutoky"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+4WoUyThsz6MxO…",
+                "end": 23,
+                "expanded_url": "https://t.me/+4WoUyThsz6MxOTAx",
+                "start": 0,
+                "url": "https://t.co/cJViMvoNav"
+              }
+            ]
+          }
+        },
+        "id": "1781745564738281472",
+        "is_identity_verified": false,
+        "location": "在化学极乐世界无实体的电子枢纽ww",
+        "most_recent_tweet_id": "2125346246235939027",
+        "name": "枢纽Toky",
+        "pinned_tweet_id": "2108233279229047033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1781745564738281472/1780291296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059978102059696128/DD34Uxdu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1478,
+          "following_count": 430,
+          "like_count": 2962,
+          "listed_count": 3,
+          "media_count": 183,
+          "tweet_count": 1117
+        },
+        "url": "https://t.co/cJViMvoNav",
+        "username": "Stolly21_TG",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

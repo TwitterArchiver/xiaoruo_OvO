@@ -1,0 +1,172 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115964324594565120"
+      ]
+    },
+    "author_id": "1874452702824202240",
+    "conversation_id": "2115964335512305995",
+    "created_at": "2026-10-30T00:29:44.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T01:29:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115964335512305995"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/DBRde4fSfY",
+          "end": 30,
+          "expanded_url": "https://x.com/xiaoruo_OvO/status/2115964335512305995/photo/1",
+          "media_key": "3_2115964324594565120",
+          "start": 7,
+          "url": "https://t.co/DBRde4fSfY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115964335512305995",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2115964324594565120"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "背完一遍了！ https://t.co/DBRde4fSfY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115964324594565120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV1qV6TbwAAE1rw.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115964324594565120"
+          ]
+        },
+        "author_id": "1874452702824202240",
+        "conversation_id": "2115964335512305995",
+        "created_at": "2026-10-30T00:29:44.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T01:29:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115964335512305995"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DBRde4fSfY",
+              "end": 30,
+              "expanded_url": "https://x.com/xiaoruo_OvO/status/2115964335512305995/photo/1",
+              "media_key": "3_2115964324594565120",
+              "start": 7,
+              "url": "https://t.co/DBRde4fSfY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115964335512305995",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115964324594565120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "背完一遍了！ https://t.co/DBRde4fSfY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "这是一个将死之人 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/Yj84w7wPyR"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115964335512305995",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3023,
+          "following_count": 79,
+          "like_count": 4004,
+          "listed_count": 4,
+          "media_count": 214,
+          "tweet_count": 2951
+        },
+        "url": "https://t.co/Yj84w7wPyR",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

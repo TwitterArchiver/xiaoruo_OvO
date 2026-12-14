@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2128831839116890442",
+    "created_at": "2026-12-04T12:40:36.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T13:40:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128831839116890442"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/okaoluvp/statu…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/okaoluvp/status/2128392893471785089",
+          "start": 6,
+          "url": "https://t.co/AM4v6ZIcEq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128831839116890442",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128392893471785089",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "卧槽还真是 https://t.co/AM4v6ZIcEq"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2128831839116890442",
+        "created_at": "2026-12-04T12:40:36.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T13:40:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128831839116890442"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/okaoluvp/statu…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/okaoluvp/status/2128392893471785089",
+              "start": 6,
+              "url": "https://t.co/AM4v6ZIcEq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128831839116890442",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128392893471785089",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "卧槽还真是 https://t.co/AM4v6ZIcEq"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2078779772361232385",
+        "conversation_id": "2128392893471785089",
+        "created_at": "2026-12-03T07:36:24.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T08:36:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128392893471785089"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128392893471785089",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 566,
+          "impression_count": 478035,
+          "like_count": 8591,
+          "quote_count": 42,
+          "reply_count": 286,
+          "retweet_count": 396
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得《进击的巨人》被封，会不会就是因为太符合国情了？？？\n\n什么墙内墙外、信息封锁、集体篡改记忆……\n\n越看越觉得有点眼熟啊😧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128831839116890442",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3215,
+          "following_count": 107,
+          "like_count": 4604,
+          "listed_count": 4,
+          "media_count": 235,
+          "tweet_count": 3261
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-19T09:52:18.000Z",
+        "description": "07年大学生 ai爱好者\n最吊的代充： https://t.co/aSZj3hNVHl",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "chaoai.vip",
+                "end": 43,
+                "expanded_url": "http://chaoai.vip",
+                "start": 20,
+                "url": "https://t.co/aSZj3hNVHl"
+              }
+            ]
+          }
+        },
+        "id": "2078779772361232385",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128829203940549024",
+        "name": "okaolu",
+        "pinned_tweet_id": "2108603458182094874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078779772361232385/1793167640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093645726404472832/6-KNDj36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14898,
+          "following_count": 9721,
+          "like_count": 1188,
+          "listed_count": 24,
+          "media_count": 405,
+          "tweet_count": 34367
+        },
+        "url": "",
+        "username": "okaoluvp",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

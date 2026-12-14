@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2124287096693436629",
+    "created_at": "2026-11-22T15:44:33.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T16:44:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124529476361195917"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1807430850637963264",
+          "start": 0,
+          "username": "hugeFSG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124529476361195917",
+    "in_reply_to_user_id": "1807430850637963264",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124287096693436629",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hugeFSG 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1862,
+        "media_key": "3_2124287089579827201",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXr72l9aoAEncTf.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2124287096693436629",
+        "created_at": "2026-11-22T15:44:33.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T16:44:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124529476361195917"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1807430850637963264",
+              "start": 0,
+              "username": "hugeFSG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124529476361195917",
+        "in_reply_to_user_id": "1807430850637963264",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124287096693436629",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hugeFSG 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124287089579827201"
+          ]
+        },
+        "author_id": "1807430850637963264",
+        "conversation_id": "2124287096693436629",
+        "created_at": "2026-11-21T23:41:25.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T00:41:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124287096693436629"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cXb4hskuAo",
+              "end": 54,
+              "expanded_url": "https://x.com/hugeFSG/status/2124287096693436629/photo/1",
+              "media_key": "3_2124287089579827201",
+              "start": 31,
+              "url": "https://t.co/cXb4hskuAo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124287096693436629",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124287089579827201"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 26339,
+          "like_count": 449,
+          "quote_count": 2,
+          "reply_count": 349,
+          "retweet_count": 270
+        },
+        "reply_settings": "everyone",
+        "text": "三等奖的50元可折合为等值物品，不吃糖的抽到二等奖可折合现金 https://t.co/cXb4hskuAo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124529476361195917",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3224,
+          "following_count": 91,
+          "like_count": 4347,
+          "listed_count": 4,
+          "media_count": 221,
+          "tweet_count": 3135
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-30T15:08:10.000Z",
+        "description": "人在南京、广州/大二在读工科药娘🍥/重焦轻抑/荣迷/半英语母语者/前化竞生，广东省二/舞萌w4/本体是猪，正在饿瘦/偶尔割手/讨厌数学/最爱的猪猪@LalshCat",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 73,
+                "username": "LalshCat"
+              }
+            ]
+          }
+        },
+        "id": "1807430850637963264",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124290224289403041",
+        "name": "罗莎",
+        "pinned_tweet_id": "2124287096693436629",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1986781957259239424/6VlvJSmt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 881,
+          "following_count": 202,
+          "like_count": 156,
+          "listed_count": 0,
+          "media_count": 152,
+          "tweet_count": 1084
+        },
+        "url": "",
+        "username": "hugeFSG",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

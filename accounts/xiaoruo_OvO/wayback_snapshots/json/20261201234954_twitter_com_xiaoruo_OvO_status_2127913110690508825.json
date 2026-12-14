@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2127913110690508825",
+    "created_at": "2026-12-01T23:49:54.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T00:49:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127913110690508825"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ambereh2k/stat…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/ambereh2k/status/2127760263286034925",
+          "start": 34,
+          "url": "https://t.co/xmEEqRyU74"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127913110690508825",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127760263286034925",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "每次看到这样的已虐猫为乐评论区真是恶心得要死 狠狠地点了 一群傻逼 https://t.co/xmEEqRyU74"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2127913110690508825",
+        "created_at": "2026-12-01T23:49:54.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T00:49:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127913110690508825"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ambereh2k/stat…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/ambereh2k/status/2127760263286034925",
+              "start": 34,
+              "url": "https://t.co/xmEEqRyU74"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127913110690508825",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127760263286034925",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "每次看到这样的已虐猫为乐评论区真是恶心得要死 狠狠地点了 一群傻逼 https://t.co/xmEEqRyU74"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105396488813838336",
+        "conversation_id": "2127732409533870543",
+        "created_at": "2026-12-01T13:42:33.000Z",
+        "display_text_range": [
+          10,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T14:42:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127760263286034925"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2065049001528025088",
+              "start": 0,
+              "username": "ovocutey"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127760263286034925",
+        "in_reply_to_user_id": "2065049001528025088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5095,
+          "like_count": 107,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127732409533870543",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ovocutey 虐猫虐狗也是一流  抖音只要有猫狗的视频评论下面阴阳怪气的要死 什么手痒了 缺个足球 这些傻逼国男啥时候去死 又是满大街抽烟又是随地吐痰 恶臭味十足 真没救了啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127913110690508825",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3221,
+          "following_count": 102,
+          "like_count": 4521,
+          "listed_count": 4,
+          "media_count": 233,
+          "tweet_count": 3226
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-30T20:37:54.000Z",
+        "description": "",
+        "id": "2105396488813838336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127909922369409146",
+        "name": "Amber",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105396845023522817/l1VGi1ri_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 1,
+          "like_count": 8976,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 387
+        },
+        "url": "",
+        "username": "Ambereh2k",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-11T12:31:14.000Z",
+        "description": "奶家萌妹 奶龙是我老公（热恋中💕）\n日常分享/碎碎念/段子手   蓝v卢关💍\n谢谢你的关注和喜欢 ♡\n恶意举报我的人这辈子不能发财💢\n祝你天天开心心想事成呀！",
+        "id": "2065049001528025088",
+        "is_identity_verified": false,
+        "location": "奶蛙帝国",
+        "most_recent_tweet_id": "2127776558266163371",
+        "name": "优乐美",
+        "pinned_tweet_id": "2127591817084604456",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065049001528025088/1789467388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119727993618829312/SPvWGaw2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6182,
+          "following_count": 1781,
+          "like_count": 12420,
+          "listed_count": 7,
+          "media_count": 1513,
+          "tweet_count": 9984
+        },
+        "url": "",
+        "username": "ovocutey",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

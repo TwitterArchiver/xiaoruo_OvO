@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2123841240991224312",
+    "created_at": "2026-11-23T04:06:09.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T05:06:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124716107475161112"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1908485213325582337",
+          "start": 0,
+          "username": "jiu061900"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124716107475161112",
+    "in_reply_to_user_id": "1908485213325582337",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123841240991224312",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jiu061900 蹲蹲"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2123841240991224312",
+        "created_at": "2026-11-23T04:06:09.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:06:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124716107475161112"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1908485213325582337",
+              "start": 0,
+              "username": "jiu061900"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124716107475161112",
+        "in_reply_to_user_id": "1908485213325582337",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123841240991224312",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jiu061900 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1908485213325582337",
+        "conversation_id": "2123841240991224312",
+        "created_at": "2026-11-20T18:09:45.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T19:09:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123841240991224312"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123841240991224312",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 3520,
+          "like_count": 104,
+          "quote_count": 1,
+          "reply_count": 87,
+          "retweet_count": 86
+        },
+        "reply_settings": "everyone",
+        "text": "助力500fo想和同类互fo呀……所以准备抽奖了！\n第一名15克pr（邮费自付）\n第二名10克pr（邮费自付）\n剩下是两个5.2r安慰奖\nww没什么钱所以就这些（）\n参与条件：转帖评论关注喵♡\n开奖日期11.27 不抽三无账号\n喜欢吃pr的快来😋😋"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124716107475161112",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3225,
+          "following_count": 93,
+          "like_count": 4353,
+          "listed_count": 4,
+          "media_count": 221,
+          "tweet_count": 3140
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-05T11:41:57.000Z",
+        "description": "查成分互fo喵 只回同类\n非健全 💊🩸infp-t  bsd太宰爱情向梦女、超天酱亲情向梦女 不拒一切  合法用药 遵医嘱 不卖药 没有渠道  TG: https://t.co/jmb8UOcow1 偶尔发梦向♡主页均是稿件",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/jiu0619w",
+                "end": 99,
+                "expanded_url": "http://t.me/jiu0619w",
+                "start": 76,
+                "url": "https://t.co/jmb8UOcow1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiu061900",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiu061900",
+                "start": 0,
+                "url": "https://t.co/7G8XTrbvFX"
+              }
+            ]
+          }
+        },
+        "id": "1908485213325582337",
+        "is_identity_verified": false,
+        "location": "普瑞巴林星球",
+        "most_recent_tweet_id": "2124673600578077028",
+        "name": "鸠",
+        "pinned_tweet_id": "2123841240991224312",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908485213325582337/1793423334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122571373142790144/eVOIMamN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 503,
+          "following_count": 450,
+          "like_count": 2517,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 583
+        },
+        "url": "https://t.co/7G8XTrbvFX",
+        "username": "jiu061900",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

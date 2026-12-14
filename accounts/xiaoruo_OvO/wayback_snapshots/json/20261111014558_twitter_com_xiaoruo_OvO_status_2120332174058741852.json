@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2120171649576444354",
+    "created_at": "2026-11-11T01:45:58.000Z",
+    "display_text_range": [
+      16,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T02:45:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120332174058741852"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1022009171938562049",
+          "start": 0,
+          "username": "KnightdreamRyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120332174058741852",
+    "in_reply_to_user_id": "1022009171938562049",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120319590261751968",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KnightdreamRyu 谁知道他妈的咋想的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2120171649576444354",
+        "created_at": "2026-11-11T01:45:58.000Z",
+        "display_text_range": [
+          16,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T02:45:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120332174058741852"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1022009171938562049",
+              "start": 0,
+              "username": "KnightdreamRyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120332174058741852",
+        "in_reply_to_user_id": "1022009171938562049",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120319590261751968",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KnightdreamRyu 谁知道他妈的咋想的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1022009171938562049",
+        "conversation_id": "2120171649576444354",
+        "created_at": "2026-11-11T00:55:58.000Z",
+        "display_text_range": [
+          13,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T01:55:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120319590261751968"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1874452702824202240",
+              "start": 0,
+              "username": "xiaoruo_OvO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120319590261751968",
+        "in_reply_to_user_id": "1874452702824202240",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120171649576444354",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoruo_OvO 傻逼啊，怎么能这么傻逼？早干什么了啊她？而且最起码的这种信任都没有吗？当自己是什么企业老板还是政府领导吗还得拍照记录。全方位的傻逼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "这是一个将死之人 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/Yj84w7wPyR"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120332174058741852",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3184,
+          "following_count": 80,
+          "like_count": 4246,
+          "listed_count": 4,
+          "media_count": 220,
+          "tweet_count": 3057
+        },
+        "url": "https://t.co/Yj84w7wPyR",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-25T06:42:29.000Z",
+        "description": "男。在日社畜。老号收放君已炸。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/alibabayushisi…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/alibabayushisigeshishizi1",
+                "start": 0,
+                "url": "https://t.co/wYVGyBGu4u"
+              }
+            ]
+          }
+        },
+        "id": "1022009171938562049",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120319590261751968",
+        "name": "收收放放放",
+        "pinned_tweet_id": "2119010315367285145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1022009171938562049/1745365331",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092225913329266688/mP-eV8c6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 51,
+          "like_count": 2776,
+          "listed_count": 1,
+          "media_count": 224,
+          "tweet_count": 1540
+        },
+        "url": "https://t.co/wYVGyBGu4u",
+        "username": "KnightdreamRyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120783426194395136"
+      ],
+      "media_source_tweet_id": [
+        "2120783445051981904"
+      ]
+    },
+    "author_id": "1874452702824202240",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120904193921925176",
+    "created_at": "2026-11-12T15:38:58.000Z",
+    "display_text_range": [
+      0,
+      99
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T16:38:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120904193921925176"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2086520886773915648",
+          "start": 3,
+          "username": "Crossroad96102"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LcXuAbpT8E",
+          "end": 99,
+          "expanded_url": "https://x.com/Crossroad96102/status/2120783445051981904/photo/1",
+          "media_key": "3_2120783426194395136",
+          "start": 76,
+          "url": "https://t.co/LcXuAbpT8E"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120904193921925176",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120783426194395136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 42
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120783445051981904",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Crossroad96102: 付邮送两个人各一盒愈美\n前提是转发这条和我主页门槛的那一条帖子 后天随机数开\n\n感谢各位了 我只是想活下去呜呜 https://t.co/LcXuAbpT8E"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2120783426194395136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW6JSivaUAAEvmq.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120783426194395136"
+          ],
+          "media_source_tweet_id": [
+            "2120783445051981904"
+          ]
+        },
+        "author_id": "1874452702824202240",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120904193921925176",
+        "created_at": "2026-11-12T15:38:58.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T16:38:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120904193921925176"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2086520886773915648",
+              "start": 3,
+              "username": "Crossroad96102"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LcXuAbpT8E",
+              "end": 99,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120783445051981904/photo/1",
+              "media_key": "3_2120783426194395136",
+              "start": 76,
+              "url": "https://t.co/LcXuAbpT8E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120904193921925176",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120783426194395136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 42
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120783445051981904",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Crossroad96102: 付邮送两个人各一盒愈美\n前提是转发这条和我主页门槛的那一条帖子 后天随机数开\n\n感谢各位了 我只是想活下去呜呜 https://t.co/LcXuAbpT8E"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120783426194395136"
+          ]
+        },
+        "author_id": "2086520886773915648",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120783445051981904",
+        "created_at": "2026-11-12T07:39:10.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T08:39:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120783445051981904"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LcXuAbpT8E",
+              "end": 79,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120783445051981904/photo/1",
+              "media_key": "3_2120783426194395136",
+              "start": 56,
+              "url": "https://t.co/LcXuAbpT8E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120783445051981904",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120783426194395136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3225,
+          "like_count": 61,
+          "quote_count": 0,
+          "reply_count": 36,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "付邮送两个人各一盒愈美\n前提是转发这条和我主页门槛的那一条帖子 后天随机数开\n\n感谢各位了 我只是想活下去呜呜 https://t.co/LcXuAbpT8E"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "这是一个将死之人 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/Yj84w7wPyR"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120904193921925176",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3184,
+          "following_count": 81,
+          "like_count": 4253,
+          "listed_count": 4,
+          "media_count": 220,
+          "tweet_count": 3061
+        },
+        "url": "https://t.co/Yj84w7wPyR",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T18:40:29.000Z",
+        "description": "第三世 随缘巡回互关\n可以叫我岚/09/异性恋/lgbt 友好🌈\nbd 确诊/💊🈹🚬/jiraikei/\n喜欢可爱的人 回直 fo 喜欢的 oder",
+        "id": "2086520886773915648",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120898253072073145",
+        "name": "ShizukI1iiii",
+        "pinned_tweet_id": "2120877786093212142",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086520886773915648/1793041084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120473160378413056/Ng3dBoB7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 528,
+          "following_count": 132,
+          "like_count": 25,
+          "listed_count": 1,
+          "media_count": 19,
+          "tweet_count": 84
+        },
+        "url": "",
+        "username": "Crossroad96102",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

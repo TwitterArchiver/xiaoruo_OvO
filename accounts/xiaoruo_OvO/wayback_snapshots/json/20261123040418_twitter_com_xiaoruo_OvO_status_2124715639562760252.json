@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2124715639562760252",
+    "created_at": "2026-11-23T04:04:18.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T05:04:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124715639562760252"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2123162568332087296",
+          "start": 3,
+          "username": "Shizuki202611"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124715639562760252",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 113
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123293554189766827",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Shizuki202611: 求巡回互关🥲🥲我是 shizuki\n开个小抽奖 我除了烂命一条和药什么也没有\n需要转赞评+关注\n一等奖：iso \n二等奖：一盒普瑞巴林（150mg）\n三等奖：一盒愈美片（两板）\n四等奖：5.2 ×10\n只希望我的号不要再被炸 登录不上去无法…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1286,
+        "media_key": "3_2123293535570997249",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd0OI2XsAE_S39.jpg",
+        "width": 1024
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2123293535562530816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXd0OI0WgAA5S2O.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2124715639562760252",
+        "created_at": "2026-11-23T04:04:18.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:04:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124715639562760252"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2123162568332087296",
+              "start": 3,
+              "username": "Shizuki202611"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124715639562760252",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 113
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123293554189766827",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Shizuki202611: 求巡回互关🥲🥲我是 shizuki\n开个小抽奖 我除了烂命一条和药什么也没有\n需要转赞评+关注\n一等奖：iso \n二等奖：一盒普瑞巴林（150mg）\n三等奖：一盒愈美片（两板）\n四等奖：5.2 ×10\n只希望我的号不要再被炸 登录不上去无法…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123293535570997249",
+            "3_2123293535562530816"
+          ]
+        },
+        "author_id": "2123162568332087296",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123293554189766827",
+        "created_at": "2026-11-19T05:53:26.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T06:53:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123293554189766827"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/N60nNS6CN2",
+              "end": 146,
+              "expanded_url": "https://x.com/Shizuki202611/status/2123293554189766827/photo/1",
+              "media_key": "3_2123293535570997249",
+              "start": 123,
+              "url": "https://t.co/N60nNS6CN2"
+            },
+            {
+              "display_url": "pic.x.com/N60nNS6CN2",
+              "end": 146,
+              "expanded_url": "https://x.com/Shizuki202611/status/2123293554189766827/photo/2",
+              "media_key": "3_2123293535562530816",
+              "start": 123,
+              "url": "https://t.co/N60nNS6CN2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123293554189766827",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123293535570997249"
+          },
+          {
+            "media_key": "3_2123293535562530816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 6512,
+          "like_count": 153,
+          "quote_count": 5,
+          "reply_count": 101,
+          "retweet_count": 113
+        },
+        "reply_settings": "everyone",
+        "text": "求巡回互关🥲🥲我是 shizuki\n开个小抽奖 我除了烂命一条和药什么也没有\n需要转赞评+关注\n一等奖：iso \n二等奖：一盒普瑞巴林（150mg）\n三等奖：一盒愈美片（两板）\n四等奖：5.2 ×10\n只希望我的号不要再被炸 登录不上去无法开奖 https://t.co/N60nNS6CN2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124715639562760252",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3225,
+          "following_count": 91,
+          "like_count": 4352,
+          "listed_count": 4,
+          "media_count": 221,
+          "tweet_count": 3137
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-18T21:15:22.000Z",
+        "description": "🚪52/88/188/520/888 \n想找我🌍121861486\n常驻广东中山 深圳广州大湾区都能去 \n 需要线下非绿请 dm 1888 起 \n最大爱好是打偶像梦幻祭 \n巡回互关中 欢迎 oder 互关",
+        "id": "2123162568332087296",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124583924143968275",
+        "name": "Shizukiki（8964 下海版）",
+        "pinned_tweet_id": "2124583040680952269",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2123162568332087296/1795069560",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123389750069366784/zjf9Y0S__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 214,
+          "following_count": 162,
+          "like_count": 14,
+          "listed_count": 0,
+          "media_count": 33,
+          "tweet_count": 109
+        },
+        "url": "",
+        "username": "Shizuki202611",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

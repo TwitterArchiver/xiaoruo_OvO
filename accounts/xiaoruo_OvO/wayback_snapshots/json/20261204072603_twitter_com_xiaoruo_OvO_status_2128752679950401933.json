@@ -1,0 +1,506 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2128752679950401933",
+    "created_at": "2026-12-04T07:26:03.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T08:26:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128752679950401933"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/chendaozai97/s…",
+          "end": 71,
+          "expanded_url": "https://twitter.com/chendaozai97/status/2128432133123301385",
+          "start": 48,
+          "url": "https://t.co/9g9JeHJ0rV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128752679950401933",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128432133123301385",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的愿望是我也能够成为这样的人 这些温暖的人们给予了我活下去的动力 我也希望我能够这样温暖他人 https://t.co/9g9JeHJ0rV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2128432003905454080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1oXFbgAA5eRl.jpg",
+        "width": 665
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2128432012109516800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1o1pbkAAyJDg.jpg",
+        "width": 846
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2128432020997181440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1pWwakAAGBAe.jpg",
+        "width": 641
+      },
+      {
+        "height": 1026,
+        "media_key": "3_2128432030367318016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1p5qbgAABrbQ.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2128432040462917632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1qfRaIAA7rtE.jpg",
+        "width": 950
+      },
+      {
+        "height": 722,
+        "media_key": "3_2128432051171020800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1rHKa0AAAZ17.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2128432057995177984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1rglbMAAzLDz.jpg",
+        "width": 906
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2128432067491020800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1sD9aQAA-KCY.jpg",
+        "width": 757
+      },
+      {
+        "height": 1144,
+        "media_key": "3_2128432074684350464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1sewbwAAlz0L.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2128432083987210240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1tBaaIAAY4IR.jpg",
+        "width": 650
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2128432094313619456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1tn4aoAAQxOd.jpg",
+        "width": 659
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2128432105726332928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1uSZa0AAcT8t.jpg",
+        "width": 743
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2128432115809476608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1u39bYAARBas.jpg",
+        "width": 969
+      },
+      {
+        "height": 460,
+        "media_key": "3_2128432124126720000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYm1vW8acAAzwC6.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2128752679950401933",
+        "created_at": "2026-12-04T07:26:03.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T08:26:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128752679950401933"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/chendaozai97/s…",
+              "end": 71,
+              "expanded_url": "https://twitter.com/chendaozai97/status/2128432133123301385",
+              "start": 48,
+              "url": "https://t.co/9g9JeHJ0rV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128752679950401933",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128432133123301385",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的愿望是我也能够成为这样的人 这些温暖的人们给予了我活下去的动力 我也希望我能够这样温暖他人 https://t.co/9g9JeHJ0rV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128432003905454080",
+            "3_2128432012109516800",
+            "3_2128432020997181440",
+            "3_2128432030367318016",
+            "3_2128432040462917632",
+            "3_2128432051171020800",
+            "3_2128432057995177984",
+            "3_2128432067491020800",
+            "3_2128432074684350464",
+            "3_2128432083987210240",
+            "3_2128432094313619456",
+            "3_2128432105726332928",
+            "3_2128432115809476608",
+            "3_2128432124126720000"
+          ]
+        },
+        "author_id": "1706531177014980608",
+        "conversation_id": "2128432133123301385",
+        "created_at": "2026-12-03T10:12:19.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T11:12:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128432133123301385"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/1",
+              "media_key": "3_2128432003905454080",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/2",
+              "media_key": "3_2128432012109516800",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/3",
+              "media_key": "3_2128432020997181440",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/4",
+              "media_key": "3_2128432030367318016",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/5",
+              "media_key": "3_2128432040462917632",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/6",
+              "media_key": "3_2128432051171020800",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/7",
+              "media_key": "3_2128432057995177984",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/8",
+              "media_key": "3_2128432067491020800",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/9",
+              "media_key": "3_2128432074684350464",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/10",
+              "media_key": "3_2128432083987210240",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/11",
+              "media_key": "3_2128432094313619456",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/12",
+              "media_key": "3_2128432105726332928",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/13",
+              "media_key": "3_2128432115809476608",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            },
+            {
+              "display_url": "pic.x.com/tS7ug7ERm8",
+              "end": 39,
+              "expanded_url": "https://x.com/chendaozai97/status/2128432133123301385/photo/14",
+              "media_key": "3_2128432124126720000",
+              "start": 16,
+              "url": "https://t.co/tS7ug7ERm8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128432133123301385",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128432003905454080"
+          },
+          {
+            "media_key": "3_2128432012109516800"
+          },
+          {
+            "media_key": "3_2128432020997181440"
+          },
+          {
+            "media_key": "3_2128432030367318016"
+          },
+          {
+            "media_key": "3_2128432040462917632"
+          },
+          {
+            "media_key": "3_2128432051171020800"
+          },
+          {
+            "media_key": "3_2128432057995177984"
+          },
+          {
+            "media_key": "3_2128432067491020800"
+          },
+          {
+            "media_key": "3_2128432074684350464"
+          },
+          {
+            "media_key": "3_2128432083987210240"
+          },
+          {
+            "media_key": "3_2128432094313619456"
+          },
+          {
+            "media_key": "3_2128432105726332928"
+          },
+          {
+            "media_key": "3_2128432115809476608"
+          },
+          {
+            "media_key": "3_2128432124126720000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1011,
+          "impression_count": 1087067,
+          "like_count": 3691,
+          "quote_count": 16,
+          "reply_count": 59,
+          "retweet_count": 217
+        },
+        "reply_settings": "everyone",
+        "text": "情商真的是一种与生俱来的天赋！ https://t.co/tS7ug7ERm8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128752679950401933",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3215,
+          "following_count": 104,
+          "like_count": 4566,
+          "listed_count": 4,
+          "media_count": 234,
+          "tweet_count": 3252
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-26T04:48:38.000Z",
+        "description": "加密｜日常｜段子｜ 吃瓜  |  撸毛",
+        "id": "1706531177014980608",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128735931540935158",
+        "name": "随风sky",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1706531177014980608/1779499638",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1706532518579843072/BV2eapbO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4361,
+          "following_count": 2757,
+          "like_count": 3440,
+          "listed_count": 1,
+          "media_count": 90,
+          "tweet_count": 3750
+        },
+        "url": "",
+        "username": "chendaozai97",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

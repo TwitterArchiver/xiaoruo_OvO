@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2117855392210501960",
+    "created_at": "2026-11-04T06:54:02.000Z",
+    "display_text_range": [
+      31,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T07:54:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117872984987955515"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1051173694779863040",
+          "start": 0,
+          "username": "madina__mart"
+        },
+        {
+          "end": 30,
+          "id": "1133190478290046978",
+          "start": 14,
+          "username": "OscarSa45267516"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117872984987955515",
+    "in_reply_to_user_id": "1051173694779863040",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117855392210501960",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@madina__mart @OscarSa45267516 求呀！！！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2117855392210501960",
+        "created_at": "2026-11-04T06:54:02.000Z",
+        "display_text_range": [
+          31,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T07:54:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117872984987955515"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1051173694779863040",
+              "start": 0,
+              "username": "madina__mart"
+            },
+            {
+              "end": 30,
+              "id": "1133190478290046978",
+              "start": 14,
+              "username": "OscarSa45267516"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117872984987955515",
+        "in_reply_to_user_id": "1051173694779863040",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117855392210501960",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@madina__mart @OscarSa45267516 求呀！！！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1051173694779863040",
+        "conversation_id": "2117855392210501960",
+        "created_at": "2026-11-04T05:44:08.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:44:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117855392210501960"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 37,
+              "id": "1133190478290046978",
+              "start": 21,
+              "username": "OscarSa45267516"
+            },
+            {
+              "end": 139,
+              "id": "1133190478290046978",
+              "start": 123,
+              "username": "OscarSa45267516"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117855392210501960",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 110,
+          "like_count": 8,
+          "quote_count": 1,
+          "reply_count": 10,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "因为有三个没有私聊我，所以要重新抽🤔\n大号@OscarSa45267516 400fo开奖\n评论参与哇\n\na，pr*10g\nb，pr5g\nc，pr3g\nd，pr2.4g\ne，pr2g\n马斯克别封我这是合法帖子不要封我了不要封我了😡\n\n买pr私聊 @OscarSa45267516哇"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "这是一个将死之人 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/Yj84w7wPyR"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117872984987955515",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3016,
+          "following_count": 80,
+          "like_count": 4170,
+          "listed_count": 4,
+          "media_count": 220,
+          "tweet_count": 3017
+        },
+        "url": "https://t.co/Yj84w7wPyR",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-10-13T18:11:53.000Z",
+        "description": "二世复活！买pr私聊我呀\n一世账号2d4SEUFUBFzltqB\n三世账号OscarSa45267516\n一个联系不上可以换一个联系噢",
+        "id": "1051173694779863040",
+        "is_identity_verified": false,
+        "location": "美国",
+        "most_recent_tweet_id": "2117855515233714250",
+        "name": "小爱同学_二世/出售pr",
+        "pinned_tweet_id": "2116477606589870579",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1051173694779863040/1781710907",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067271497765515264/x4DT4Mus_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 228,
+          "following_count": 35,
+          "like_count": 65,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 87
+        },
+        "url": "",
+        "username": "madina__mart",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-28T01:57:18.000Z",
+        "description": "出售一些pr，欢迎私聊\n一世账号2d4SEUFUBFzltqB\n二世账号madina__mart\n一个联系不上可以换一个联系噢",
+        "id": "1133190478290046978",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117855479766614405",
+        "name": "小爱同学_三世/出售pr",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1133190478290046978/1782226130",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069432386597933056/XTveVfKH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 344,
+          "following_count": 17,
+          "like_count": 65,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 124
+        },
+        "url": "",
+        "username": "OscarSa45267516",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

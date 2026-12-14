@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2125124621947244726",
+    "created_at": "2026-11-24T07:09:27.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T08:09:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125124621947244726"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/dubiancheovo/s…",
+          "end": 70,
+          "expanded_url": "https://twitter.com/dubiancheovo/status/2121525192933732701",
+          "start": 47,
+          "url": "https://t.co/lrcMeY1RNP"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125124621947244726",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121525192933732701",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "生活在这样的地方无时无刻不在痛苦 我们山东就是这样的地方 哪怕抛弃一切孤身一人我也一定要出去 https://t.co/lrcMeY1RNP"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2125124621947244726",
+        "created_at": "2026-11-24T07:09:27.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T08:09:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125124621947244726"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/dubiancheovo/s…",
+              "end": 70,
+              "expanded_url": "https://twitter.com/dubiancheovo/status/2121525192933732701",
+              "start": 47,
+              "url": "https://t.co/lrcMeY1RNP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125124621947244726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121525192933732701",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "生活在这样的地方无时无刻不在痛苦 我们山东就是这样的地方 哪怕抛弃一切孤身一人我也一定要出去 https://t.co/lrcMeY1RNP"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1938921175918485504",
+        "conversation_id": "2121525192933732701",
+        "created_at": "2026-11-14T08:46:36.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:46:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121525192933732701"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121525192933732701",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 267,
+          "impression_count": 186727,
+          "like_count": 9381,
+          "quote_count": 41,
+          "reply_count": 212,
+          "retweet_count": 657
+        },
+        "reply_settings": "everyone",
+        "text": "远离吃狗肉的地方，远离恐同的地方、远离低分录取的地方、远离催婚的地方、远离允许随地吐痰的地方、远离性别比异常的地方，远离宠物被投毒无法维权的地方，远离小孩被教着说“动的是 gay的地方””，远离没有双休的地方，远离加班没有加班费的地方，远离虐猫成为时尚的地方。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125124621947244726",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3226,
+          "following_count": 94,
+          "like_count": 4378,
+          "listed_count": 4,
+          "media_count": 222,
+          "tweet_count": 3151
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-28T11:23:38.000Z",
+        "description": "05艺术生 crypto  现象分析 深度思考 润学",
+        "id": "1938921175918485504",
+        "is_identity_verified": false,
+        "location": "Norway",
+        "most_recent_tweet_id": "2125121602136457633",
+        "name": "我需要一张绿卡",
+        "pinned_tweet_id": "2111730272811262042",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1938921175918485504/1776778645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1938921272978624512/kd5q0-B6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12452,
+          "following_count": 869,
+          "like_count": 4707,
+          "listed_count": 15,
+          "media_count": 342,
+          "tweet_count": 5504
+        },
+        "url": "",
+        "username": "DUBIANCHEOVO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

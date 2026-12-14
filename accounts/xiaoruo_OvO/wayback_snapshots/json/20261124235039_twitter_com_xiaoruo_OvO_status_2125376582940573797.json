@@ -1,0 +1,393 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2125267721529213327",
+    "created_at": "2026-11-24T23:50:39.000Z",
+    "display_text_range": [
+      41,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T00:50:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125376582940573797"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1781745564738281472",
+          "start": 0,
+          "username": "Stolly21_TG"
+        },
+        {
+          "end": 23,
+          "id": "1641968587102621696",
+          "start": 13,
+          "username": "0voki33Me"
+        },
+        {
+          "end": 40,
+          "id": "1630829799441833987",
+          "start": 24,
+          "username": "phuongnhung3011"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125376582940573797",
+    "in_reply_to_user_id": "1781745564738281472",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125267721529213327",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Stolly21_TG @0voki33Me @phuongnhung3011 pr80拯救我呀……"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 632,
+        "media_key": "3_2125267713530675208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX53ua2aQAgYwsy.jpg",
+        "width": 632
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2125267721529213327",
+        "created_at": "2026-11-24T23:50:39.000Z",
+        "display_text_range": [
+          41,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T00:50:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125376582940573797"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1781745564738281472",
+              "start": 0,
+              "username": "Stolly21_TG"
+            },
+            {
+              "end": 23,
+              "id": "1641968587102621696",
+              "start": 13,
+              "username": "0voki33Me"
+            },
+            {
+              "end": 40,
+              "id": "1630829799441833987",
+              "start": 24,
+              "username": "phuongnhung3011"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125376582940573797",
+        "in_reply_to_user_id": "1781745564738281472",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125267721529213327",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Stolly21_TG @0voki33Me @phuongnhung3011 pr80拯救我呀……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125267713530675208"
+          ]
+        },
+        "author_id": "1781745564738281472",
+        "conversation_id": "2125267721529213327",
+        "created_at": "2026-11-24T16:38:05.000Z",
+        "display_text_range": [
+          0,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:38:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125267721529213327"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 126,
+              "id": "1630829799441833987",
+              "start": 110,
+              "username": "phuongnhung3011"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/0mZxJMQfoC",
+              "end": 183,
+              "expanded_url": "https://x.com/Stolly21_TG/status/2125267721529213327/photo/1",
+              "media_key": "3_2125267713530675208",
+              "start": 160,
+              "url": "https://t.co/0mZxJMQfoC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125267721529213327",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125267713530675208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1182,
+          "like_count": 66,
+          "quote_count": 2,
+          "reply_count": 59,
+          "retweet_count": 50
+        },
+        "reply_settings": "everyone",
+        "text": "转关赞评 提问：大家喜欢什么物质？！\n一等：2t黄油面包＋1t星陨＋1t海螺（价值700cny）\n二等：120mg1161＋3盒0.3g加巴\n三等：1盒橙普＋1盒0.3g加巴\n邮费自理 5天后开\n会认真看此贴回复！给兜麦@phuongnhung3011一些制作灵感吧~（兜麦绝赞rc在枢纽主页链接( *ˊᵕˋ)✩︎‧₊ https://t.co/0mZxJMQfoC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125376582940573797",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3225,
+          "following_count": 97,
+          "like_count": 4397,
+          "listed_count": 4,
+          "media_count": 224,
+          "tweet_count": 3161
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-20T18:03:50.000Z",
+        "description": "防炸：@shuniutoky\n学习药理的oder、ed蛆、162cm35kg、鼻吸130mgDPT存活、休学无所事事、尼古丁依赖持续、外出无能家里蹲。（互fo欢迎~查成分回fo回私信这些！有时候没及时回是上限了。。等等我´꒳` ）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 3,
+                "username": "shuniutoky"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+4WoUyThsz6MxO…",
+                "end": 23,
+                "expanded_url": "https://t.me/+4WoUyThsz6MxOTAx",
+                "start": 0,
+                "url": "https://t.co/cJViMvoNav"
+              }
+            ]
+          }
+        },
+        "id": "1781745564738281472",
+        "is_identity_verified": false,
+        "location": "在化学极乐世界无实体的电子枢纽ww",
+        "most_recent_tweet_id": "2125346246235939027",
+        "name": "枢纽Toky",
+        "pinned_tweet_id": "2108233279229047033",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1781745564738281472/1780291296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059978102059696128/DD34Uxdu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1478,
+          "following_count": 430,
+          "like_count": 2962,
+          "listed_count": 3,
+          "media_count": 183,
+          "tweet_count": 1117
+        },
+        "url": "https://t.co/cJViMvoNav",
+        "username": "Stolly21_TG",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-01T01:00:11.000Z",
+        "description": "只回fo感兴趣的\nNGL https://t.co/Dhfap4dheT\n防炸@0voki33Me2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 50,
+                "start": 39,
+                "username": "0voki33Me2"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/0voki33me",
+                "end": 36,
+                "expanded_url": "https://ngl.link/0voki33me",
+                "start": 13,
+                "url": "https://t.co/Dhfap4dheT"
+              }
+            ]
+          }
+        },
+        "id": "1641968587102621696",
+        "is_identity_verified": false,
+        "location": "可以叫我静",
+        "most_recent_tweet_id": "2125371700728799239",
+        "name": "4w4y",
+        "pinned_tweet_id": "2112172734927212678",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1641968587102621696/1771696358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025267837263380484/sO1VN491_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 954,
+          "following_count": 747,
+          "like_count": 8331,
+          "listed_count": 0,
+          "media_count": 434,
+          "tweet_count": 8438
+        },
+        "url": "",
+        "username": "0voki33Me",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-01T07:18:30.000Z",
+        "description": "兜麦实验室官方帐号\nx聚集地：https://t.co/6650RQNqNs\ntg：https://t.co/3p05oAy96M",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/i/chat/group_j…",
+                "end": 38,
+                "expanded_url": "https://x.com/i/chat/group_join/g2115399739034501372/jQ5aENMZnR",
+                "start": 15,
+                "url": "https://t.co/6650RQNqNs"
+              },
+              {
+                "display_url": "t.me/+eKK34mLXZBgwM…",
+                "end": 65,
+                "expanded_url": "https://t.me/+eKK34mLXZBgwMGQx",
+                "start": 42,
+                "url": "https://t.co/3p05oAy96M"
+              }
+            ]
+          }
+        },
+        "id": "1630829799441833987",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2125315814727516362",
+        "name": "兜麦总部(二代目）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1630829799441833987/1794902882",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122601943252238336/hwkL7WmE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28,
+          "following_count": 0,
+          "like_count": 10,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 5
+        },
+        "url": "",
+        "username": "phuongnhung3011",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

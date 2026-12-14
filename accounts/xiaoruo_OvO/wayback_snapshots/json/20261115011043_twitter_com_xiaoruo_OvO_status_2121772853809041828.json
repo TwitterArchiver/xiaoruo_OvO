@@ -1,0 +1,592 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121488893824675840",
+        "3_2121488893874982912",
+        "3_2121488893841408000",
+        "3_2121488893833011200"
+      ],
+      "media_source_tweet_id": [
+        "2121488922614399140",
+        "2121488922614399140",
+        "2121488922614399140",
+        "2121488922614399140"
+      ]
+    },
+    "author_id": "1874452702824202240",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1721576765879980032",
+          "name": "Grok Ai"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      }
+    ],
+    "conversation_id": "2121772853809041828",
+    "created_at": "2026-11-15T01:10:43.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T02:10:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121772853809041828"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1800529213675741184",
+          "start": 3,
+          "username": "waichen187098"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9ACRUNBn8e",
+          "end": 123,
+          "expanded_url": "https://x.com/waichen187098/status/2121488922614399140/photo/1",
+          "media_key": "3_2121488893824675840",
+          "start": 100,
+          "url": "https://t.co/9ACRUNBn8e"
+        },
+        {
+          "display_url": "pic.x.com/9ACRUNBn8e",
+          "end": 123,
+          "expanded_url": "https://x.com/waichen187098/status/2121488922614399140/photo/2",
+          "media_key": "3_2121488893874982912",
+          "start": 100,
+          "url": "https://t.co/9ACRUNBn8e"
+        },
+        {
+          "display_url": "pic.x.com/9ACRUNBn8e",
+          "end": 123,
+          "expanded_url": "https://x.com/waichen187098/status/2121488922614399140/photo/3",
+          "media_key": "3_2121488893841408000",
+          "start": 100,
+          "url": "https://t.co/9ACRUNBn8e"
+        },
+        {
+          "display_url": "pic.x.com/9ACRUNBn8e",
+          "end": 123,
+          "expanded_url": "https://x.com/waichen187098/status/2121488922614399140/photo/4",
+          "media_key": "3_2121488893833011200",
+          "start": 100,
+          "url": "https://t.co/9ACRUNBn8e"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121772853809041828",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121488893824675840"
+      },
+      {
+        "media_key": "3_2121488893874982912"
+      },
+      {
+        "media_key": "3_2121488893841408000"
+      },
+      {
+        "media_key": "3_2121488893833011200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 115
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121488922614399140",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @waichen187098: 抽奖啦\n你好我是尘外 我卖玉米普瑞呀\n一等奖 普瑞一盒 或折现70\n二等奖 玉米一盒 或折现35\n关注+评论+转发+点赞参与抽奖 我会在11月19号用grok抽 https://t.co/9ACRUNBn8e"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2121488893824675840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEK6KdbMAAjxFh.jpg",
+        "width": 864
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121488893874982912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEK6Kpa0AArVoj.jpg",
+        "width": 1536
+      },
+      {
+        "height": 892,
+        "media_key": "3_2121488893841408000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEK6KhagAAE_ez.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121488893833011200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEK6KfaYAAohhi.jpg",
+        "width": 878
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121488893824675840",
+            "3_2121488893874982912",
+            "3_2121488893841408000",
+            "3_2121488893833011200"
+          ],
+          "media_source_tweet_id": [
+            "2121488922614399140",
+            "2121488922614399140",
+            "2121488922614399140",
+            "2121488922614399140"
+          ]
+        },
+        "author_id": "1874452702824202240",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2121772853809041828",
+        "created_at": "2026-11-15T01:10:43.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T02:10:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121772853809041828"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1800529213675741184",
+              "start": 3,
+              "username": "waichen187098"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9ACRUNBn8e",
+              "end": 123,
+              "expanded_url": "https://x.com/waichen187098/status/2121488922614399140/photo/1",
+              "media_key": "3_2121488893824675840",
+              "start": 100,
+              "url": "https://t.co/9ACRUNBn8e"
+            },
+            {
+              "display_url": "pic.x.com/9ACRUNBn8e",
+              "end": 123,
+              "expanded_url": "https://x.com/waichen187098/status/2121488922614399140/photo/2",
+              "media_key": "3_2121488893874982912",
+              "start": 100,
+              "url": "https://t.co/9ACRUNBn8e"
+            },
+            {
+              "display_url": "pic.x.com/9ACRUNBn8e",
+              "end": 123,
+              "expanded_url": "https://x.com/waichen187098/status/2121488922614399140/photo/3",
+              "media_key": "3_2121488893841408000",
+              "start": 100,
+              "url": "https://t.co/9ACRUNBn8e"
+            },
+            {
+              "display_url": "pic.x.com/9ACRUNBn8e",
+              "end": 123,
+              "expanded_url": "https://x.com/waichen187098/status/2121488922614399140/photo/4",
+              "media_key": "3_2121488893833011200",
+              "start": 100,
+              "url": "https://t.co/9ACRUNBn8e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121772853809041828",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121488893824675840"
+          },
+          {
+            "media_key": "3_2121488893874982912"
+          },
+          {
+            "media_key": "3_2121488893841408000"
+          },
+          {
+            "media_key": "3_2121488893833011200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 115
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121488922614399140",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @waichen187098: 抽奖啦\n你好我是尘外 我卖玉米普瑞呀\n一等奖 普瑞一盒 或折现70\n二等奖 玉米一盒 或折现35\n关注+评论+转发+点赞参与抽奖 我会在11月19号用grok抽 https://t.co/9ACRUNBn8e"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121488893824675840",
+            "3_2121488893874982912",
+            "3_2121488893841408000",
+            "3_2121488893833011200"
+          ]
+        },
+        "author_id": "1800529213675741184",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2121488922614399140",
+        "created_at": "2026-11-14T06:22:29.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T07:22:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121488922614399140"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9ACRUNBn8e",
+              "end": 104,
+              "expanded_url": "https://x.com/waichen187098/status/2121488922614399140/photo/1",
+              "media_key": "3_2121488893824675840",
+              "start": 81,
+              "url": "https://t.co/9ACRUNBn8e"
+            },
+            {
+              "display_url": "pic.x.com/9ACRUNBn8e",
+              "end": 104,
+              "expanded_url": "https://x.com/waichen187098/status/2121488922614399140/photo/2",
+              "media_key": "3_2121488893874982912",
+              "start": 81,
+              "url": "https://t.co/9ACRUNBn8e"
+            },
+            {
+              "display_url": "pic.x.com/9ACRUNBn8e",
+              "end": 104,
+              "expanded_url": "https://x.com/waichen187098/status/2121488922614399140/photo/3",
+              "media_key": "3_2121488893841408000",
+              "start": 81,
+              "url": "https://t.co/9ACRUNBn8e"
+            },
+            {
+              "display_url": "pic.x.com/9ACRUNBn8e",
+              "end": 104,
+              "expanded_url": "https://x.com/waichen187098/status/2121488922614399140/photo/4",
+              "media_key": "3_2121488893833011200",
+              "start": 81,
+              "url": "https://t.co/9ACRUNBn8e"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121488922614399140",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121488893824675840"
+          },
+          {
+            "media_key": "3_2121488893874982912"
+          },
+          {
+            "media_key": "3_2121488893841408000"
+          },
+          {
+            "media_key": "3_2121488893833011200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 3721,
+          "like_count": 167,
+          "quote_count": 0,
+          "reply_count": 116,
+          "retweet_count": 115
+        },
+        "reply_settings": "everyone",
+        "text": "抽奖啦\n你好我是尘外 我卖玉米普瑞呀\n一等奖 普瑞一盒 或折现70\n二等奖 玉米一盒 或折现35\n关注+评论+转发+点赞参与抽奖 我会在11月19号用grok抽 https://t.co/9ACRUNBn8e"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "这是一个将死之人 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/Yj84w7wPyR"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121772853809041828",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3188,
+          "following_count": 81,
+          "like_count": 4260,
+          "listed_count": 4,
+          "media_count": 220,
+          "tweet_count": 3069
+        },
+        "url": "https://t.co/Yj84w7wPyR",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-11T14:03:28.000Z",
+        "description": "「诗人」前世@chenwai29719，07INFPaudhd/💊🩸/ftx非二元",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "chenwai29719"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/chenwai310",
+                "end": 23,
+                "expanded_url": "https://t.me/chenwai310",
+                "start": 0,
+                "url": "https://t.co/b6UYfQV5L0"
+              }
+            ]
+          }
+        },
+        "id": "1800529213675741184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121507557995086284",
+        "name": "尘外（pr ym在售）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1800529213675741184/1773689714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033628124311916546/g9IIycrJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 281,
+          "following_count": 101,
+          "like_count": 130,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 219
+        },
+        "url": "https://t.co/b6UYfQV5L0",
+        "username": "waichen187098",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128864068916461568",
+        "3_2128864067662360577",
+        "3_2128864067691728897"
+      ]
+    },
+    "author_id": "1874452702824202240",
+    "conversation_id": "2128864087409103171",
+    "created_at": "2026-12-04T14:48:45.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T15:48:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128864087409103171"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/mHvmDtvTpI",
+          "end": 38,
+          "expanded_url": "https://x.com/xiaoruo_OvO/status/2128864087409103171/photo/1",
+          "media_key": "3_2128864068916461568",
+          "start": 15,
+          "url": "https://t.co/mHvmDtvTpI"
+        },
+        {
+          "display_url": "pic.x.com/mHvmDtvTpI",
+          "end": 38,
+          "expanded_url": "https://x.com/xiaoruo_OvO/status/2128864087409103171/photo/2",
+          "media_key": "3_2128864067662360577",
+          "start": 15,
+          "url": "https://t.co/mHvmDtvTpI"
+        },
+        {
+          "display_url": "pic.x.com/mHvmDtvTpI",
+          "end": 38,
+          "expanded_url": "https://x.com/xiaoruo_OvO/status/2128864087409103171/photo/3",
+          "media_key": "3_2128864067691728897",
+          "start": 15,
+          "url": "https://t.co/mHvmDtvTpI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128864087409103171",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128864068916461568"
+      },
+      {
+        "media_key": "3_2128864067662360577"
+      },
+      {
+        "media_key": "3_2128864067691728897"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "关于我对各种联名的收集癖…. https://t.co/mHvmDtvTpI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2128864068916461568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYs-l2rbwAAZ21v.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2128864067662360577",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYs-lyAbsAEMwyx.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2128864067691728897",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYs-lyHb0AE0AAs.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128864068916461568",
+            "3_2128864067662360577",
+            "3_2128864067691728897"
+          ]
+        },
+        "author_id": "1874452702824202240",
+        "conversation_id": "2128864087409103171",
+        "created_at": "2026-12-04T14:48:45.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T15:48:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128864087409103171"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mHvmDtvTpI",
+              "end": 38,
+              "expanded_url": "https://x.com/xiaoruo_OvO/status/2128864087409103171/photo/1",
+              "media_key": "3_2128864068916461568",
+              "start": 15,
+              "url": "https://t.co/mHvmDtvTpI"
+            },
+            {
+              "display_url": "pic.x.com/mHvmDtvTpI",
+              "end": 38,
+              "expanded_url": "https://x.com/xiaoruo_OvO/status/2128864087409103171/photo/2",
+              "media_key": "3_2128864067662360577",
+              "start": 15,
+              "url": "https://t.co/mHvmDtvTpI"
+            },
+            {
+              "display_url": "pic.x.com/mHvmDtvTpI",
+              "end": 38,
+              "expanded_url": "https://x.com/xiaoruo_OvO/status/2128864087409103171/photo/3",
+              "media_key": "3_2128864067691728897",
+              "start": 15,
+              "url": "https://t.co/mHvmDtvTpI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128864087409103171",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128864068916461568"
+          },
+          {
+            "media_key": "3_2128864067662360577"
+          },
+          {
+            "media_key": "3_2128864067691728897"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "关于我对各种联名的收集癖…. https://t.co/mHvmDtvTpI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128864087409103171",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3215,
+          "following_count": 107,
+          "like_count": 4604,
+          "listed_count": 4,
+          "media_count": 236,
+          "tweet_count": 3262
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

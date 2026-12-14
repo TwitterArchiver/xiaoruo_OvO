@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2110766300473790503",
+    "created_at": "2026-10-15T16:14:36.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T17:14:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110766300473790503"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1670322365912461313",
+          "start": 3,
+          "username": "Seraphinexe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110766300473790503",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 660
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110252234437177796",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Seraphinexe: 很关注 很在乎 很嫉妒 很痛苦"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2110766300473790503",
+        "created_at": "2026-10-15T16:14:36.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T17:14:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110766300473790503"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1670322365912461313",
+              "start": 3,
+              "username": "Seraphinexe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110766300473790503",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 660
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110252234437177796",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Seraphinexe: 很关注 很在乎 很嫉妒 很痛苦"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1670322365912461313",
+        "conversation_id": "2110252234437177796",
+        "created_at": "2026-10-14T06:11:53.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T07:11:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110252234437177796"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110252234437177796",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 118,
+          "impression_count": 80974,
+          "like_count": 3635,
+          "quote_count": 35,
+          "reply_count": 180,
+          "retweet_count": 660
+        },
+        "reply_settings": "everyone",
+        "text": "很关注 很在乎 很嫉妒 很痛苦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "这是一个将死之人 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/Yj84w7wPyR"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110766300473790503",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3027,
+          "following_count": 77,
+          "like_count": 3777,
+          "listed_count": 4,
+          "media_count": 199,
+          "tweet_count": 2812
+        },
+        "url": "https://t.co/Yj84w7wPyR",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-18T06:47:55.000Z",
+        "description": "有些昨天是今天渴望的明天",
+        "id": "1670322365912461313",
+        "is_identity_verified": false,
+        "location": "柏林",
+        "most_recent_tweet_id": "2110740384846659641",
+        "name": "郁闷的土豆",
+        "pinned_tweet_id": "2070016020941811851",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1670322365912461313/1791308371",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107527583835553792/6xGlo-1m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1366,
+          "following_count": 119,
+          "like_count": 7604,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 784
+        },
+        "url": "",
+        "username": "Seraphinexe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

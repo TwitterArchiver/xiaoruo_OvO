@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2125861447376965704",
+    "created_at": "2026-11-26T07:57:20.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T08:57:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125861447376965704"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wlxlmjj/status…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/wlxlmjj/status/2125149925596127385",
+          "start": 6,
+          "url": "https://t.co/rTFpE84nXK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125861447376965704",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125149925596127385",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "笑的我想死 https://t.co/rTFpE84nXK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 592,
+        "media_key": "3_2125149916901371904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4MlwNbcAAFRM2.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2125861447376965704",
+        "created_at": "2026-11-26T07:57:20.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T08:57:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125861447376965704"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wlxlmjj/status…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/wlxlmjj/status/2125149925596127385",
+              "start": 6,
+              "url": "https://t.co/rTFpE84nXK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125861447376965704",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125149925596127385",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "笑的我想死 https://t.co/rTFpE84nXK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125149916901371904"
+          ]
+        },
+        "author_id": "1894997343088656384",
+        "conversation_id": "2125149925596127385",
+        "created_at": "2026-11-24T08:50:00.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:50:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125149925596127385"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DAnuaQ6iWm",
+              "end": 31,
+              "expanded_url": "https://x.com/wlxlmjj/status/2125149925596127385/photo/1",
+              "media_key": "3_2125149916901371904",
+              "start": 8,
+              "url": "https://t.co/DAnuaQ6iWm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125149925596127385",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125149916901371904"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1883,
+          "like_count": 56,
+          "quote_count": 2,
+          "reply_count": 6,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "不是，这他妈啥 https://t.co/DAnuaQ6iWm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125861447376965704",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3227,
+          "following_count": 100,
+          "like_count": 4447,
+          "listed_count": 4,
+          "media_count": 227,
+          "tweet_count": 3194
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-27T06:26:05.000Z",
+        "description": "精神病家里蹲|活人账号|114514",
+        "id": "1894997343088656384",
+        "is_identity_verified": false,
+        "location": "互联网",
+        "most_recent_tweet_id": "2125792898524615020",
+        "name": "木当歹水",
+        "pinned_tweet_id": "2104852834617618521",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1894997343088656384/1774139681",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101119606308196355/vxrdFukL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 517,
+          "following_count": 483,
+          "like_count": 15493,
+          "listed_count": 2,
+          "media_count": 69,
+          "tweet_count": 1255
+        },
+        "url": "",
+        "username": "wlxlmjj",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

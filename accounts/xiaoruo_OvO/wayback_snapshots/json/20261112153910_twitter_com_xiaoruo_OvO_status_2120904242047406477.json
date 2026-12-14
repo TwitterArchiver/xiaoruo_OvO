@@ -1,0 +1,469 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120877755311280128",
+        "3_2120877755315494912",
+        "3_2120877755302817792",
+        "3_2120877755307065344"
+      ],
+      "media_source_tweet_id": [
+        "2120877786093212142",
+        "2120877786093212142",
+        "2120877786093212142",
+        "2120877786093212142"
+      ]
+    },
+    "author_id": "1874452702824202240",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120904242047406477",
+    "created_at": "2026-11-12T15:39:10.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T16:39:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120904242047406477"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2086520886773915648",
+          "start": 3,
+          "username": "Crossroad96102"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/4sT8TpjtPs",
+          "end": 122,
+          "expanded_url": "https://x.com/Crossroad96102/status/2120877786093212142/photo/1",
+          "media_key": "3_2120877755311280128",
+          "start": 99,
+          "url": "https://t.co/4sT8TpjtPs"
+        },
+        {
+          "display_url": "pic.x.com/4sT8TpjtPs",
+          "end": 122,
+          "expanded_url": "https://x.com/Crossroad96102/status/2120877786093212142/photo/1",
+          "media_key": "3_2120877755315494912",
+          "start": 99,
+          "url": "https://t.co/4sT8TpjtPs"
+        },
+        {
+          "display_url": "pic.x.com/4sT8TpjtPs",
+          "end": 122,
+          "expanded_url": "https://x.com/Crossroad96102/status/2120877786093212142/photo/1",
+          "media_key": "3_2120877755302817792",
+          "start": 99,
+          "url": "https://t.co/4sT8TpjtPs"
+        },
+        {
+          "display_url": "pic.x.com/4sT8TpjtPs",
+          "end": 122,
+          "expanded_url": "https://x.com/Crossroad96102/status/2120877786093212142/photo/1",
+          "media_key": "3_2120877755307065344",
+          "start": 99,
+          "url": "https://t.co/4sT8TpjtPs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120904242047406477",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120877755311280128"
+      },
+      {
+        "media_key": "3_2120877755315494912"
+      },
+      {
+        "media_key": "3_2120877755302817792"
+      },
+      {
+        "media_key": "3_2120877755307065344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120877786093212142",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Crossroad96102: 我先把置顶换一下\n最大爱好是 od 打偶像梦幻祭和吃谷\n四年 oder 💊🈹🍺🚬|jiraikei\n\n求你了给我打钱或过🚪\n只回关同类 男的要和我聊天请过🚪 https://t.co/4sT8TpjtPs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1635,
+        "media_key": "3_2120877755311280128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7fFOFbUAAeRJG.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2120877755315494912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7fFOGboAAalFu.jpg",
+        "width": 1536
+      },
+      {
+        "height": 903,
+        "media_key": "3_2120877755302817792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7fFODaMAA8PP3.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2120877755307065344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW7fFOEbAAAZjGc.jpg",
+        "width": 1620
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120877755311280128",
+            "3_2120877755315494912",
+            "3_2120877755302817792",
+            "3_2120877755307065344"
+          ],
+          "media_source_tweet_id": [
+            "2120877786093212142",
+            "2120877786093212142",
+            "2120877786093212142",
+            "2120877786093212142"
+          ]
+        },
+        "author_id": "1874452702824202240",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120904242047406477",
+        "created_at": "2026-11-12T15:39:10.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T16:39:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120904242047406477"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2086520886773915648",
+              "start": 3,
+              "username": "Crossroad96102"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/4sT8TpjtPs",
+              "end": 122,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120877786093212142/photo/1",
+              "media_key": "3_2120877755311280128",
+              "start": 99,
+              "url": "https://t.co/4sT8TpjtPs"
+            },
+            {
+              "display_url": "pic.x.com/4sT8TpjtPs",
+              "end": 122,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120877786093212142/photo/1",
+              "media_key": "3_2120877755315494912",
+              "start": 99,
+              "url": "https://t.co/4sT8TpjtPs"
+            },
+            {
+              "display_url": "pic.x.com/4sT8TpjtPs",
+              "end": 122,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120877786093212142/photo/1",
+              "media_key": "3_2120877755302817792",
+              "start": 99,
+              "url": "https://t.co/4sT8TpjtPs"
+            },
+            {
+              "display_url": "pic.x.com/4sT8TpjtPs",
+              "end": 122,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120877786093212142/photo/1",
+              "media_key": "3_2120877755307065344",
+              "start": 99,
+              "url": "https://t.co/4sT8TpjtPs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120904242047406477",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120877755311280128"
+          },
+          {
+            "media_key": "3_2120877755315494912"
+          },
+          {
+            "media_key": "3_2120877755302817792"
+          },
+          {
+            "media_key": "3_2120877755307065344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120877786093212142",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Crossroad96102: 我先把置顶换一下\n最大爱好是 od 打偶像梦幻祭和吃谷\n四年 oder 💊🈹🍺🚬|jiraikei\n\n求你了给我打钱或过🚪\n只回关同类 男的要和我聊天请过🚪 https://t.co/4sT8TpjtPs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120877755311280128",
+            "3_2120877755315494912",
+            "3_2120877755302817792",
+            "3_2120877755307065344"
+          ]
+        },
+        "author_id": "2086520886773915648",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120877786093212142",
+        "created_at": "2026-11-12T13:54:02.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:54:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120877786093212142"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4sT8TpjtPs",
+              "end": 102,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120877786093212142/photo/1",
+              "media_key": "3_2120877755311280128",
+              "start": 79,
+              "url": "https://t.co/4sT8TpjtPs"
+            },
+            {
+              "display_url": "pic.x.com/4sT8TpjtPs",
+              "end": 102,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120877786093212142/photo/1",
+              "media_key": "3_2120877755315494912",
+              "start": 79,
+              "url": "https://t.co/4sT8TpjtPs"
+            },
+            {
+              "display_url": "pic.x.com/4sT8TpjtPs",
+              "end": 102,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120877786093212142/photo/1",
+              "media_key": "3_2120877755302817792",
+              "start": 79,
+              "url": "https://t.co/4sT8TpjtPs"
+            },
+            {
+              "display_url": "pic.x.com/4sT8TpjtPs",
+              "end": 102,
+              "expanded_url": "https://x.com/Crossroad96102/status/2120877786093212142/photo/1",
+              "media_key": "3_2120877755307065344",
+              "start": 79,
+              "url": "https://t.co/4sT8TpjtPs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120877786093212142",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120877755311280128"
+          },
+          {
+            "media_key": "3_2120877755315494912"
+          },
+          {
+            "media_key": "3_2120877755302817792"
+          },
+          {
+            "media_key": "3_2120877755307065344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 981,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "我先把置顶换一下\n最大爱好是 od 打偶像梦幻祭和吃谷\n四年 oder 💊🈹🍺🚬|jiraikei\n\n求你了给我打钱或过🚪\n只回关同类 男的要和我聊天请过🚪 https://t.co/4sT8TpjtPs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "这是一个将死之人 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/Yj84w7wPyR"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120904242047406477",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3184,
+          "following_count": 81,
+          "like_count": 4253,
+          "listed_count": 4,
+          "media_count": 220,
+          "tweet_count": 3063
+        },
+        "url": "https://t.co/Yj84w7wPyR",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-09T18:40:29.000Z",
+        "description": "第三世 随缘巡回互关\n可以叫我岚/09/异性恋/lgbt 友好🌈\nbd 确诊/💊🈹🚬/jiraikei/\n喜欢可爱的人 回直 fo 喜欢的 oder",
+        "id": "2086520886773915648",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120898253072073145",
+        "name": "ShizukI1iiii",
+        "pinned_tweet_id": "2120877786093212142",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086520886773915648/1793041084",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120473160378413056/Ng3dBoB7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 528,
+          "following_count": 132,
+          "like_count": 25,
+          "listed_count": 1,
+          "media_count": 19,
+          "tweet_count": 84
+        },
+        "url": "",
+        "username": "Crossroad96102",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

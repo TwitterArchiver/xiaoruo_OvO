@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2126188733603180794",
+    "created_at": "2026-11-27T12:42:57.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T13:42:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126295714938655201"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1022009171938562049",
+          "start": 0,
+          "username": "KnightdreamRyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126295714938655201",
+    "in_reply_to_user_id": "1022009171938562049",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126188733603180794",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KnightdreamRyu 要幸福呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2126188725336174592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYG9YXMacAAcaQ9.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2126188733603180794",
+        "created_at": "2026-11-27T12:42:57.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:42:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126295714938655201"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1022009171938562049",
+              "start": 0,
+              "username": "KnightdreamRyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126295714938655201",
+        "in_reply_to_user_id": "1022009171938562049",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126188733603180794",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KnightdreamRyu 要幸福呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126188725336174592"
+          ]
+        },
+        "author_id": "1022009171938562049",
+        "conversation_id": "2126188733603180794",
+        "created_at": "2026-11-27T05:37:51.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T06:37:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126188733603180794"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5xCpHKRcjg",
+              "end": 35,
+              "expanded_url": "https://x.com/KnightdreamRyu/status/2126188733603180794/photo/1",
+              "media_key": "3_2126188725336174592",
+              "start": 12,
+              "url": "https://t.co/5xCpHKRcjg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126188733603180794",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126188725336174592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 234,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "在幸福呢(◍•ᴗ•◍) https://t.co/5xCpHKRcjg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126295714938655201",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3225,
+          "following_count": 100,
+          "like_count": 4481,
+          "listed_count": 4,
+          "media_count": 229,
+          "tweet_count": 3207
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-25T06:42:29.000Z",
+        "description": "男。在日社畜。老号收放君已炸。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/alibabayushisi…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/alibabayushisigeshishizi1",
+                "start": 0,
+                "url": "https://t.co/wYVGyBGu4u"
+              }
+            ]
+          }
+        },
+        "id": "1022009171938562049",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126265639237304533",
+        "name": "收收放放放",
+        "pinned_tweet_id": "2119010315367285145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1022009171938562049/1745365331",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092225913329266688/mP-eV8c6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 52,
+          "like_count": 3066,
+          "listed_count": 1,
+          "media_count": 234,
+          "tweet_count": 1611
+        },
+        "url": "https://t.co/wYVGyBGu4u",
+        "username": "KnightdreamRyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

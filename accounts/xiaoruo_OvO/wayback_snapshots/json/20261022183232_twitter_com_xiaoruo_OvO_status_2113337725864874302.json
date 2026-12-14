@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2113337725864874302",
+    "created_at": "2026-10-22T18:32:32.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T19:32:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113337725864874302"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2078779772361232385",
+          "start": 3,
+          "username": "gaochao17lngs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113337725864874302",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113221800066969658",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gaochao17lngs: 孩子们一定要远离大学里的入团入党积极分子￼￼￼￼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2113337725864874302",
+        "created_at": "2026-10-22T18:32:32.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T19:32:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113337725864874302"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2078779772361232385",
+              "start": 3,
+              "username": "gaochao17lngs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113337725864874302",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113221800066969658",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gaochao17lngs: 孩子们一定要远离大学里的入团入党积极分子￼￼￼￼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2078779772361232385",
+        "conversation_id": "2113221800066969658",
+        "created_at": "2026-10-22T10:51:53.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T11:51:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113221800066969658"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113221800066969658",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 43861,
+          "like_count": 220,
+          "quote_count": 0,
+          "reply_count": 58,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "孩子们一定要远离大学里的入团入党积极分子￼￼￼￼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "这是一个将死之人 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/Yj84w7wPyR"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113337725864874302",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3024,
+          "following_count": 76,
+          "like_count": 3883,
+          "listed_count": 4,
+          "media_count": 208,
+          "tweet_count": 2887
+        },
+        "url": "https://t.co/Yj84w7wPyR",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-19T09:52:18.000Z",
+        "description": "07年大学生 ai爱好者",
+        "id": "2078779772361232385",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113306912402067613",
+        "name": "okaolu",
+        "pinned_tweet_id": "2108603458182094874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2078779772361232385/1790006022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093645726404472832/6-KNDj36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6940,
+          "following_count": 5814,
+          "like_count": 1342,
+          "listed_count": 6,
+          "media_count": 70,
+          "tweet_count": 9614
+        },
+        "url": "",
+        "username": "gaochao17lngs",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

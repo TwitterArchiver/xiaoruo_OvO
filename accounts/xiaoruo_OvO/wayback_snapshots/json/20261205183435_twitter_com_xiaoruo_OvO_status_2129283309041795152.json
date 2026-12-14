@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2129283309041795152",
+    "created_at": "2026-12-05T18:34:35.000Z",
+    "display_text_range": [
+      0,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T19:34:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129283309041795152"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2050599095442804736",
+          "start": 3,
+          "username": "zzgrk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129283309041795152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 107
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129111588338892942",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zzgrk: 我是今年唯一一个没买超长蛋挞没买固体杨枝甘露固体草莓没买糖葫芦没买烤红薯没买苹果糖的女孩，我们可以聊聊吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2129283309041795152",
+        "created_at": "2026-12-05T18:34:35.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T19:34:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129283309041795152"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2050599095442804736",
+              "start": 3,
+              "username": "zzgrk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129283309041795152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 107
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129111588338892942",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zzgrk: 我是今年唯一一个没买超长蛋挞没买固体杨枝甘露固体草莓没买糖葫芦没买烤红薯没买苹果糖的女孩，我们可以聊聊吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2050599095442804736",
+        "conversation_id": "2129111588338892942",
+        "created_at": "2026-12-05T07:12:14.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T08:12:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129111588338892942"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129111588338892942",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 25,
+          "impression_count": 101365,
+          "like_count": 2408,
+          "quote_count": 44,
+          "reply_count": 159,
+          "retweet_count": 107
+        },
+        "reply_settings": "everyone",
+        "text": "我是今年唯一一个没买超长蛋挞没买固体杨枝甘露固体草莓没买糖葫芦没买烤红薯没买苹果糖的女孩，我们可以聊聊吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129283309041795152",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3216,
+          "following_count": 109,
+          "like_count": 4631,
+          "listed_count": 4,
+          "media_count": 236,
+          "tweet_count": 3275
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-02T15:35:21.000Z",
+        "description": "我爱发啥发啥",
+        "id": "2050599095442804736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129282993542119457",
+        "name": "433",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2050599095442804736/1779285985",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056407584689819648/JEZLk6pU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 906,
+          "following_count": 94,
+          "like_count": 3034,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 548
+        },
+        "url": "",
+        "username": "zzgrk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

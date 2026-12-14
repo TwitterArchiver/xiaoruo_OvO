@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2125441156251275353",
+    "created_at": "2026-11-25T09:07:01.000Z",
+    "display_text_range": [
+      26,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T10:07:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125516595305075082"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2114973531176112128",
+          "start": 0,
+          "username": "Yuki1161_pcpy"
+        },
+        {
+          "end": 25,
+          "id": "1908485213325582337",
+          "start": 15,
+          "username": "jiu061900"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125516595305075082",
+    "in_reply_to_user_id": "2114973531176112128",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125441156251275353",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki1161_pcpy @jiu061900 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1312,
+        "media_key": "3_2125441147535564800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX8Vdm3bIAAz1GJ.jpg",
+        "width": 976
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2125441156251275353",
+        "created_at": "2026-11-25T09:07:01.000Z",
+        "display_text_range": [
+          26,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T10:07:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125516595305075082"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2114973531176112128",
+              "start": 0,
+              "username": "Yuki1161_pcpy"
+            },
+            {
+              "end": 25,
+              "id": "1908485213325582337",
+              "start": 15,
+              "username": "jiu061900"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125516595305075082",
+        "in_reply_to_user_id": "2114973531176112128",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125441156251275353",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki1161_pcpy @jiu061900 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125441147535564800"
+          ]
+        },
+        "author_id": "2114973531176112128",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125441156251275353",
+        "created_at": "2026-11-25T04:07:15.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T05:07:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125441156251275353"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JNSKIpgO24",
+              "end": 163,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2125441156251275353/photo/1",
+              "media_key": "3_2125441147535564800",
+              "start": 140,
+              "url": "https://t.co/JNSKIpgO24"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125441156251275353",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125441147535564800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1425,
+          "like_count": 69,
+          "quote_count": 2,
+          "reply_count": 39,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "各位好我是岐哥的10世\n马上300fo了 我打算做一個400fo预热\n无论是以前眼熟我的ban了我的还是fo过的\n都可以转帖+fo和评论是那一世遇见我的来参与\n人机号以及诡异账号无法参与\n\n抽 8份8.88r 口令红包以及 4份我自制的pr胶囊6t（邮费自理）\n\n12月1日开奖 https://t.co/JNSKIpgO24"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125516595305075082",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3226,
+          "following_count": 96,
+          "like_count": 4405,
+          "listed_count": 4,
+          "media_count": 224,
+          "tweet_count": 3167
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:54:14.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n岐哥10世/唯一 @Cecey33 共号中随机发帖\n🐱💊🔪🩸📷/混乱中立/欢迎探讨\n8.0  @Yuki114514_DXM",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "Cecey33"
+              },
+              {
+                "end": 76,
+                "start": 61,
+                "username": "Yuki114514_DXM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/RSnRV8boVj"
+              }
+            ]
+          }
+        },
+        "id": "2114973531176112128",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2125505904661692736",
+        "name": "岐哥¹⁰#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114973531176112128/1795576051",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125425064724361216/Sddaeb4S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 329,
+          "following_count": 294,
+          "like_count": 120,
+          "listed_count": 1,
+          "media_count": 21,
+          "tweet_count": 226
+        },
+        "url": "https://t.co/RSnRV8boVj",
+        "username": "Yuki1161_pcpy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-05T11:41:57.000Z",
+        "description": "查成分互fo喵 只回同类\n非健全 💊🩸infp-t  bsd太宰爱情向梦女、超天酱亲情向梦女 不拒一切  合法用药 遵医嘱 不卖药 没有渠道  TG: https://t.co/jmb8UOcow1 偶尔发梦向♡主页均是稿件",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/jiu0619w",
+                "end": 99,
+                "expanded_url": "http://t.me/jiu0619w",
+                "start": 76,
+                "url": "https://t.co/jmb8UOcow1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiu061900",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiu061900",
+                "start": 0,
+                "url": "https://t.co/7G8XTrbvFX"
+              }
+            ]
+          }
+        },
+        "id": "1908485213325582337",
+        "is_identity_verified": false,
+        "location": "字母数字星球",
+        "most_recent_tweet_id": "2125451051428147680",
+        "name": "鸠",
+        "pinned_tweet_id": "2123841240991224312",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1908485213325582337/1793423334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125096847916281856/fQIsQIaa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 529,
+          "following_count": 468,
+          "like_count": 2626,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 609
+        },
+        "url": "https://t.co/7G8XTrbvFX",
+        "username": "jiu061900",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

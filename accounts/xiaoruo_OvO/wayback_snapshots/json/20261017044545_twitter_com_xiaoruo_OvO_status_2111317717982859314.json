@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110751725909127168",
+        "3_2110751725909065729"
+      ],
+      "media_source_tweet_id": [
+        "2110751737258897509",
+        "2110751737258897509"
+      ]
+    },
+    "author_id": "1874452702824202240",
+    "conversation_id": "2111317717982859314",
+    "created_at": "2026-10-17T04:45:45.000Z",
+    "display_text_range": [
+      0,
+      64
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T05:45:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111317717982859314"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1937327331670175744",
+          "start": 3,
+          "username": "wangzaimedia"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pgV8qOGDZI",
+          "end": 64,
+          "expanded_url": "https://x.com/wangzaimedia/status/2110751737258897509/photo/1",
+          "media_key": "3_2110751725909127168",
+          "start": 41,
+          "url": "https://t.co/pgV8qOGDZI"
+        },
+        {
+          "display_url": "pic.x.com/pgV8qOGDZI",
+          "end": 64,
+          "expanded_url": "https://x.com/wangzaimedia/status/2110751737258897509/photo/1",
+          "media_key": "3_2110751725909065729",
+          "start": 41,
+          "url": "https://t.co/pgV8qOGDZI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111317717982859314",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110751725909127168"
+      },
+      {
+        "media_key": "3_2110751725909065729"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 84
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110751737258897509",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wangzaimedia: 为了支持我创业，我爷我奶收集的 AI 新闻🥹 https://t.co/pgV8qOGDZI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2025,
+        "media_key": "3_2110751725909127168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrlgu_bMAARgP7.jpg",
+        "width": 1440
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2110751725909065729",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUrlgu_aQAEbIDh.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110751725909127168",
+            "3_2110751725909065729"
+          ],
+          "media_source_tweet_id": [
+            "2110751737258897509",
+            "2110751737258897509"
+          ]
+        },
+        "author_id": "1874452702824202240",
+        "conversation_id": "2111317717982859314",
+        "created_at": "2026-10-17T04:45:45.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T05:45:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111317717982859314"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1937327331670175744",
+              "start": 3,
+              "username": "wangzaimedia"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pgV8qOGDZI",
+              "end": 64,
+              "expanded_url": "https://x.com/wangzaimedia/status/2110751737258897509/photo/1",
+              "media_key": "3_2110751725909127168",
+              "start": 41,
+              "url": "https://t.co/pgV8qOGDZI"
+            },
+            {
+              "display_url": "pic.x.com/pgV8qOGDZI",
+              "end": 64,
+              "expanded_url": "https://x.com/wangzaimedia/status/2110751737258897509/photo/1",
+              "media_key": "3_2110751725909065729",
+              "start": 41,
+              "url": "https://t.co/pgV8qOGDZI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111317717982859314",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110751725909127168"
+          },
+          {
+            "media_key": "3_2110751725909065729"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 84
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110751737258897509",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wangzaimedia: 为了支持我创业，我爷我奶收集的 AI 新闻🥹 https://t.co/pgV8qOGDZI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110751725909127168",
+            "3_2110751725909065729"
+          ]
+        },
+        "author_id": "1937327331670175744",
+        "conversation_id": "2110751737258897509",
+        "created_at": "2026-10-15T15:16:44.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T16:16:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110751737258897509"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pgV8qOGDZI",
+              "end": 46,
+              "expanded_url": "https://x.com/wangzaimedia/status/2110751737258897509/photo/1",
+              "media_key": "3_2110751725909127168",
+              "start": 23,
+              "url": "https://t.co/pgV8qOGDZI"
+            },
+            {
+              "display_url": "pic.x.com/pgV8qOGDZI",
+              "end": 46,
+              "expanded_url": "https://x.com/wangzaimedia/status/2110751737258897509/photo/1",
+              "media_key": "3_2110751725909065729",
+              "start": 23,
+              "url": "https://t.co/pgV8qOGDZI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110751737258897509",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110751725909127168"
+          },
+          {
+            "media_key": "3_2110751725909065729"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 187,
+          "impression_count": 160222,
+          "like_count": 3388,
+          "quote_count": 27,
+          "reply_count": 256,
+          "retweet_count": 84
+        },
+        "reply_settings": "everyone",
+        "text": "为了支持我创业，我爷我奶收集的 AI 新闻🥹 https://t.co/pgV8qOGDZI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "这是一个将死之人 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/Yj84w7wPyR"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111317717982859314",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3027,
+          "following_count": 78,
+          "like_count": 3814,
+          "listed_count": 4,
+          "media_count": 201,
+          "tweet_count": 2832
+        },
+        "url": "https://t.co/Yj84w7wPyR",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-24T01:50:12.000Z",
+        "description": "抖音&小红书&视频号：汪仔进化论\n厦大+利兹新传 & 小说作者✒️\nIP+AI 营销咨询 & 内容获客🪄\n本人答疑社群 &知识库 199🚪",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "xhslink.cn/o/5rzZAcgUpb3",
+                "end": 23,
+                "expanded_url": "https://xhslink.cn/o/5rzZAcgUpb3",
+                "start": 0,
+                "url": "https://t.co/nJ2AdAOeIz"
+              }
+            ]
+          }
+        },
+        "id": "1937327331670175744",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111315562932720011",
+        "name": "汪仔",
+        "pinned_tweet_id": "2108624155918905803",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1937327331670175744/1789169972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111291085297512448/8sHEupmd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4503,
+          "following_count": 471,
+          "like_count": 13260,
+          "listed_count": 14,
+          "media_count": 649,
+          "tweet_count": 4788
+        },
+        "url": "https://t.co/nJ2AdAOeIz",
+        "username": "wangzaimedia",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

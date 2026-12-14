@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2115424312769540165",
+    "created_at": "2026-10-28T15:28:49.000Z",
+    "display_text_range": [
+      16,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T16:28:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115465818205196791"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1022009171938562049",
+          "start": 0,
+          "username": "KnightdreamRyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115465818205196791",
+    "in_reply_to_user_id": "1022009171938562049",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115424312769540165",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KnightdreamRyu 🫂🫂"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4032,
+        "media_key": "3_2115424303508590592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVt_Mi_bkAA5V4S.jpg",
+        "width": 3024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2115424312769540165",
+        "created_at": "2026-10-28T15:28:49.000Z",
+        "display_text_range": [
+          16,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T16:28:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115465818205196791"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1022009171938562049",
+              "start": 0,
+              "username": "KnightdreamRyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115465818205196791",
+        "in_reply_to_user_id": "1022009171938562049",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115424312769540165",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KnightdreamRyu 🫂🫂"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115424303508590592"
+          ]
+        },
+        "author_id": "1022009171938562049",
+        "conversation_id": "2115424312769540165",
+        "created_at": "2026-10-28T12:43:53.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T13:43:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115424312769540165"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zW5Xyt8SFD",
+              "end": 61,
+              "expanded_url": "https://x.com/KnightdreamRyu/status/2115424312769540165/photo/1",
+              "media_key": "3_2115424303508590592",
+              "start": 38,
+              "url": "https://t.co/zW5Xyt8SFD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115424312769540165",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115424303508590592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 89,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不想说话了(｡•́︿•̀｡)\n好累，好不容易买两个蛋挞，还糊了。\n不顺利。 https://t.co/zW5Xyt8SFD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "这是一个将死之人 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/Yj84w7wPyR"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115465818205196791",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3024,
+          "following_count": 79,
+          "like_count": 3972,
+          "listed_count": 4,
+          "media_count": 211,
+          "tweet_count": 2929
+        },
+        "url": "https://t.co/Yj84w7wPyR",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-25T06:42:29.000Z",
+        "description": "男。在日社畜。老号收放君已炸。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/alibabayushisi…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/alibabayushisigeshishizi/bit",
+                "start": 0,
+                "url": "https://t.co/E4jHzJcGnG"
+              }
+            ]
+          }
+        },
+        "id": "1022009171938562049",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115424312769540165",
+        "name": "收收放放放",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1022009171938562049/1745365331",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092225913329266688/mP-eV8c6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 50,
+          "like_count": 2381,
+          "listed_count": 1,
+          "media_count": 205,
+          "tweet_count": 1428
+        },
+        "url": "https://t.co/E4jHzJcGnG",
+        "username": "KnightdreamRyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

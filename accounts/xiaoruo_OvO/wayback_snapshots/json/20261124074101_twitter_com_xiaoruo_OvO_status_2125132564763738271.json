@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124718380674637824"
+      ],
+      "media_source_tweet_id": [
+        "2124718389671456944"
+      ]
+    },
+    "author_id": "1874452702824202240",
+    "conversation_id": "2125132564763738271",
+    "created_at": "2026-11-24T07:41:01.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T08:41:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125132564763738271"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1824369572558016516",
+          "start": 3,
+          "username": "sama_ybp"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/BuWJHf8xzL",
+          "end": 59,
+          "expanded_url": "https://x.com/sama_ybp/status/2124718389671456944/photo/1",
+          "media_key": "3_2124718380674637824",
+          "start": 36,
+          "url": "https://t.co/BuWJHf8xzL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125132564763738271",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124718380674637824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 202
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124718389671456944",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sama_ybp: 好像还真是。\n为什么国人会变成这样\n😭😭😭 https://t.co/BuWJHf8xzL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1038,
+        "media_key": "3_2124718380674637824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyEHCfa4AAfxe9.jpg",
+        "width": 680
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124718380674637824"
+          ],
+          "media_source_tweet_id": [
+            "2124718389671456944"
+          ]
+        },
+        "author_id": "1874452702824202240",
+        "conversation_id": "2125132564763738271",
+        "created_at": "2026-11-24T07:41:01.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T08:41:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125132564763738271"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1824369572558016516",
+              "start": 3,
+              "username": "sama_ybp"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/BuWJHf8xzL",
+              "end": 59,
+              "expanded_url": "https://x.com/sama_ybp/status/2124718389671456944/photo/1",
+              "media_key": "3_2124718380674637824",
+              "start": 36,
+              "url": "https://t.co/BuWJHf8xzL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125132564763738271",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124718380674637824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 202
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124718389671456944",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sama_ybp: 好像还真是。\n为什么国人会变成这样\n😭😭😭 https://t.co/BuWJHf8xzL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124718380674637824"
+          ]
+        },
+        "author_id": "1824369572558016516",
+        "conversation_id": "2124718389671456944",
+        "created_at": "2026-11-23T04:15:14.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:15:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124718389671456944"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BuWJHf8xzL",
+              "end": 45,
+              "expanded_url": "https://x.com/sama_ybp/status/2124718389671456944/photo/1",
+              "media_key": "3_2124718380674637824",
+              "start": 22,
+              "url": "https://t.co/BuWJHf8xzL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124718389671456944",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124718380674637824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 349,
+          "impression_count": 63903,
+          "like_count": 2146,
+          "quote_count": 21,
+          "reply_count": 116,
+          "retweet_count": 202
+        },
+        "reply_settings": "everyone",
+        "text": "好像还真是。\n为什么国人会变成这样\n😭😭😭 https://t.co/BuWJHf8xzL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125132564763738271",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3226,
+          "following_count": 94,
+          "like_count": 4394,
+          "listed_count": 4,
+          "media_count": 222,
+          "tweet_count": 3154
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-16T08:56:36.000Z",
+        "description": "🎓 08｜SWE在读｜持续订阅OpenAI200Pro、Claude Pro、Gemini Ultra.\n 制作梗图.\n如果有侵权冒犯请私信我删除.",
+        "id": "1824369572558016516",
+        "is_identity_verified": false,
+        "location": "月球背面",
+        "most_recent_tweet_id": "2125122149828760061",
+        "name": "Alice",
+        "pinned_tweet_id": "2124490357098619132",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1824369572558016516/1793363635",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103866108075974656/vMXdZbjy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4424,
+          "following_count": 1793,
+          "like_count": 14807,
+          "listed_count": 3,
+          "media_count": 1425,
+          "tweet_count": 10652
+        },
+        "url": "",
+        "username": "sama_ybp",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

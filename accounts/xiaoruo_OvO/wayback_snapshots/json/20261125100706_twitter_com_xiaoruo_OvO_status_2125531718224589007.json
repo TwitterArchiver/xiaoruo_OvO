@@ -1,0 +1,218 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2125531718224589007",
+    "created_at": "2026-11-25T10:07:06.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T11:07:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125531718224589007"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lelexcda/statu…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/lelexcda/status/2125053271077487090",
+          "start": 4,
+          "url": "https://t.co/rZXdrLtdqJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125531718224589007",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125053271077487090",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我想玩 https://t.co/rZXdrLtdqJ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2125531718224589007",
+        "created_at": "2026-11-25T10:07:06.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T11:07:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125531718224589007"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lelexcda/statu…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/lelexcda/status/2125053271077487090",
+              "start": 4,
+              "url": "https://t.co/rZXdrLtdqJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125531718224589007",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125053271077487090",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我想玩 https://t.co/rZXdrLtdqJ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2117129459421827072",
+        "conversation_id": "2125053271077487090",
+        "created_at": "2026-11-24T02:25:56.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T03:25:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125053271077487090"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125053271077487090",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 88,
+          "impression_count": 157932,
+          "like_count": 3883,
+          "quote_count": 45,
+          "reply_count": 247,
+          "retweet_count": 150
+        },
+        "reply_settings": "everyone",
+        "text": "小鸡鸡男有福了裹上蜡烛液就是脆皮捏捏"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "我认知低说话不过脑子别骂我 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/EzA0w2dikT"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125531718224589007",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3225,
+          "following_count": 97,
+          "like_count": 4412,
+          "listed_count": 4,
+          "media_count": 224,
+          "tweet_count": 3173
+        },
+        "url": "https://t.co/EzA0w2dikT",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-02T05:41:08.000Z",
+        "description": "",
+        "id": "2117129459421827072",
+        "is_identity_verified": false,
+        "location": "有🚪",
+        "most_recent_tweet_id": "2125473522747363664",
+        "name": "Lin",
+        "pinned_tweet_id": "2117148837295063431",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2117129459421827072/1794102368",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122307225553448960/cTFjYG52_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 690,
+          "following_count": 56,
+          "like_count": 238,
+          "listed_count": 1,
+          "media_count": 23,
+          "tweet_count": 163
+        },
+        "url": "",
+        "username": "Lelexcda",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

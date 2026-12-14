@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1874452702824202240",
+    "conversation_id": "2122715269047239049",
+    "created_at": "2026-11-17T15:35:32.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T16:35:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122715269047239049"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2039366613582090240",
+          "start": 3,
+          "username": "yinlrr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122715269047239049",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 506
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122098578864922895",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yinlrr: 热知识：父母当着孩子的面吵架是child abuse，完全虐童，会给小孩造成严重甚至一生无法治愈的童年创伤。\n\n甚至比打小孩还严重，因为儿童的大脑还在发育中，长期处于精神高度紧张类似于让儿童暴露在战争环境中，会造成儿童大脑结构损伤和严重的ptsd，大部分…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1874452702824202240",
+        "conversation_id": "2122715269047239049",
+        "created_at": "2026-11-17T15:35:32.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:35:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122715269047239049"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2039366613582090240",
+              "start": 3,
+              "username": "yinlrr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122715269047239049",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 506
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122098578864922895",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yinlrr: 热知识：父母当着孩子的面吵架是child abuse，完全虐童，会给小孩造成严重甚至一生无法治愈的童年创伤。\n\n甚至比打小孩还严重，因为儿童的大脑还在发育中，长期处于精神高度紧张类似于让儿童暴露在战争环境中，会造成儿童大脑结构损伤和严重的ptsd，大部分…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2039366613582090240",
+        "conversation_id": "2122098578864922895",
+        "created_at": "2026-11-15T22:45:02.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T23:45:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122098578864922895"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122098578864922895",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "热知识：父母当着孩子的面吵架是child abuse，完全虐童，会给小孩造成严重甚至一生无法治愈的童年创伤。\n\n甚至比打小孩还严重，因为儿童的大脑还在发育中，长期处于精神高度紧张类似于让儿童暴露在战争环境中，会造成儿童大脑结构损伤和严重的ptsd，大部分是终身无法治愈的，某种程度上是脑损了。\n\n95%的老中父母都是虐童犯人，还好意思优绩主义道德绑架，完全罪犯。￼"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1020,
+          "impression_count": 258570,
+          "like_count": 6103,
+          "quote_count": 96,
+          "reply_count": 221,
+          "retweet_count": 506
+        },
+        "reply_settings": "everyone",
+        "text": "热知识：父母当着孩子的面吵架是child abuse，完全虐童，会给小孩造成严重甚至一生无法治愈的童年创伤。\n\n甚至比打小孩还严重，因为儿童的大脑还在发育中，长期处于精神高度紧张类似于让儿童暴露在战争环境中，会造成儿童大脑结构损伤和严重的ptsd，大部分是终身无法治愈的，某种程度上是脑损了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-01-01T13:48:59.000Z",
+        "description": "这是一个将死之人 匿名提问箱在链接",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ruo%E2%80%86yu…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ruo%E2%80%86yun%E2%80%86o%E2%80%86wo1",
+                "start": 0,
+                "url": "https://t.co/Yj84w7wPyR"
+              }
+            ]
+          }
+        },
+        "id": "1874452702824202240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122715269047239049",
+        "name": "冰美式大王",
+        "pinned_tweet_id": "1986189015998214439",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874452702824202240/1768843578",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101488841962201088/VkDWGlLF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3185,
+          "following_count": 84,
+          "like_count": 4292,
+          "listed_count": 4,
+          "media_count": 220,
+          "tweet_count": 3084
+        },
+        "url": "https://t.co/Yj84w7wPyR",
+        "username": "xiaoruo_OvO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-01T15:38:12.000Z",
+        "description": "闲鱼交流群：https://t.co/83GdaSsSNW\n🧑‍🎓05年 985本丨🇭🇰 翘课香港实习\n主攻闲鱼副业丨出海\n做人生的价值投资",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/yinlrrr",
+                "end": 29,
+                "expanded_url": "https://t.me/yinlrrr",
+                "start": 6,
+                "url": "https://t.co/83GdaSsSNW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/yinleren",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/yinleren",
+                "start": 0,
+                "url": "https://t.co/rGNLcX0J4Q"
+              }
+            ]
+          }
+        },
+        "id": "2039366613582090240",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2122696825983688762",
+        "name": "因冷丨yinlr",
+        "pinned_tweet_id": "2096268211222392961",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039366613582090240/1789678203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074810039525945344/N3Rxsppm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13238,
+          "following_count": 92,
+          "like_count": 7712,
+          "listed_count": 28,
+          "media_count": 214,
+          "tweet_count": 3140
+        },
+        "url": "https://t.co/rGNLcX0J4Q",
+        "username": "yinlrr",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
